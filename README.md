@@ -1,16 +1,16 @@
-## Hi there 👋
+### Omar Abdulaziz — Backend Developer
 
-<!--
-**oAziz94/oAziz94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building and shipping full production systems — not just prototypes.
 
-Here are some ideas to get you started:
+- 🛒 **[Nile Kings Cotton](https://nilekingscotton.com)** — Arabic RTL e-commerce platform with a
+  location-based delivery-routing engine that assigns orders to the nearest partner or distributor.
+  Live since March 2026, generating real revenue.
+- 💇 **[Alrouby Beauty Salon & SPA](https://alrouby-salon.com)** — Live booking and salon-management
+  system on the PERN stack, with real-time queue and staff management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Node.js · Express · React · Next.js · PostgreSQL · MySQL · MongoDB · Supabase
+
+**Workflow:** I use AI-assisted tools (Cursor, Claude Code) as part of my regular development
+process — debugging, testing, and iterating on live production code.
+
+📫 [LinkedIn](https://www.linkedin.com/in/omar-abdulaziz-dev/)
